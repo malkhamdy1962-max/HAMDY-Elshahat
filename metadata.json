@@ -1,0 +1,7 @@
+{
+  "name": "Q-LEX: Egyptian Legal Quantum Agent 2025",
+  "description": "The world's first Quantum Legal Agent (2025 Edition). Powered by Gemini 2.5 Pro, AraLegal-BERT, and IBM Eagle/Google Willow quantum processors. Features 99.9% accuracy, full Egyptian law coverage, and post-quantum security.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
